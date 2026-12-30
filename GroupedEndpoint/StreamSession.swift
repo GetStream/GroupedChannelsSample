@@ -16,31 +16,31 @@ extension LoginUser {
     static let member01 = LoginUser(
         id: "member_01",
         name: "Member 1",
-        token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoibWVtYmVyXzAxIn0.JEXL5-mvLcz96EG-CUSbdYgY-hex3iqktL75uSi_Uoo"
+        token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoibWVtYmVyXzAxIn0.eTw0NTaQsyYDbgOC1VDlzggfqPAualOCTMWcGS-vTpU"
     )
 
     static let member02 = LoginUser(
         id: "member_02",
         name: "Member 2",
-        token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoibWVtYmVyXzAyIn0.z9gG7F9u-td_It3WA2kGOkI_Li5TtrcFh3YAi4AxgT0"
+        token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoibWVtYmVyXzAyIn0.GTTJ1ix4AOcWeeZeTxKaYoxmo2y6tDN_letMPOKN76c"
     )
 
     static let member03 = LoginUser(
         id: "member_03",
         name: "Member 3",
-        token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoibWVtYmVyXzAzIn0.G5e_HucwuVmWKB6NjuE-izAltTxH_k-AyY5RlAo-2VY"
+        token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoibWVtYmVyXzAzIn0.w0acVJryW93axJ7L3P-BDqY2vsSXKIDE0xhN21l_daQ"
     )
 
     static let myuser01 = LoginUser(
         id: "myuser_1",
         name: "User 1",
-        token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoibXl1c2VyXzEifQ.aJlwQTyW7XXO_1lB1s4tjucWzhzycXgODi_t2-ngsG4"
+        token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoibXl1c2VyXzEifQ.fMyRGmUzrGtBLpwh90FA4sxmcsJOwGlJOmMo0S3drxs"
     )
     
     static let myuser02 = LoginUser(
         id: "myuser_2",
         name: "User 2",
-        token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoibXl1c2VyXzIifQ.rrb4ucCeRuNZYOAKWw3XKIbriUAUmCNaYHcvmrhTeFo"
+        token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoibXl1c2VyXzIifQ.P1H5FPj7Pk4fT2vIg0piWkhCppSkzIUORDYw-ZOLeSg"
     )
     
     static let availableUsers: [LoginUser] = [
